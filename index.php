@@ -261,6 +261,8 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
   <div class="soba-hero-deco">蕎</div>
   <div class="soba-hero-inner">
     <div class="soba-hero-text">
+      <p id="nye-note" style="display:block;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.6em 1.1em;background:#fef9f0;color:#2c1810;border-left:4px solid #c0392b;border-radius:4px;line-height:1.5;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.25);"><strong style="display:block;font-size:1rem;color:#c0392b;">年末年始も休まず営業します</strong><span style="font-size:.82rem;"><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">通常どおりご予約いただけます</span></span></p>
+      <script>if (Date.now() >= Date.UTC(2027, 0, 3, 15, 0, 0)) document.getElementById('nye-note').remove();</script>
       <div class="soba-hero-eyebrow">忍野八海 そば打ち体験教室</div>
       <h1 class="soba-hero-title">手打ちの<br>一碗に<br>宿る魂</h1>
       <p class="soba-hero-sub">SOBA MAKING EXPERIENCE · FUJIYOSHIDA</p>
