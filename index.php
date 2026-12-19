@@ -562,7 +562,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <div class="tsb-feature-img"><img loading="lazy" decoding="async" src="assets/soba_cutting_noodles.jpg" alt="そば打ち体験 麺切りの様子"></div>
 <div class="tsb-feature-body">
 <div class="tsb-feature-name">忍野八海 そば打ち体験</div>
-<div class="tsb-feature-price">¥3,700<small>（税込）/ 1名</small></div>
+<div class="tsb-feature-price">¥3,700<small>（税込）/ 1名</small></div><!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><div class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></div>
 <p class="tsb-feature-desc">富士山の湧き水で打つ手打ちそば。粉から、こねる・のばす・切るまでご自身の手で仕上げます。打ちたてのそばは、冷たいそば＋温かいつけ汁でお召し上がりいただけます。</p>
 <a href="contact/" class="tsb-btn">体験を予約する</a>
 </div>
@@ -741,7 +741,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <td style="text-align: right; width: 18.6164%;"><strong>￥3,500</strong></td>
 </tr>
 <tr>
-<th style="background-color: #f5f5f5; font-size: 12px; width: 81.2579%;">忍野八海そば作り</th>
+<th style="background-color: #f5f5f5; font-size: 12px; width: 81.2579%;">忍野八海そば作り<!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><span class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></span></th>
 <td style="text-align: right; width: 18.6164%;"><strong>￥3,700</strong></td>
 </tr>
 <tr>
@@ -1223,5 +1223,6 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <?php include "footer.php"; ?>
 <script type="text/javascript" src="js/lib.min.js"></script>
 <script type="text/javascript" src="js/script.js?v=202611130146"></script>
+<script>(function(){var c=document.querySelectorAll('.nye-camp'),i;if(Date.now()>=Date.UTC(2027,0,3,15,0,0)){for(i=c.length-1;i>=0;i--)c[i].parentNode.removeChild(c[i]);}else if(location.search.indexOf('nye-preview')>-1){for(i=0;i<c.length;i++)c[i].style.display='block';}})();</script>
 </body>
 </html>
