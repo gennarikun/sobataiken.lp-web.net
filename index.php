@@ -261,7 +261,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
   <div class="soba-hero-deco">蕎</div>
   <div class="soba-hero-inner">
     <div class="soba-hero-text">
-      <p id="nye-note" style="display:block;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.6em 1.1em;background:#fef9f0;color:#2c1810;border-left:4px solid #c0392b;border-radius:4px;line-height:1.5;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.25);"><strong style="display:block;font-size:1rem;color:#c0392b;">年末年始も休まず営業します</strong><span style="font-size:.82rem;"><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">通常どおりご予約いただけます</span></span><!-- 年末年始キャンペーン（仮の文）：中身が決まったら文を差し替え、display:none を display:block にする --><span id="nye-campaign" style="display:none;margin-top:.45em;padding-top:.45em;border-top:1px dashed #c0392b;font-size:.82rem;"><strong style="color:#c0392b;">【12/30〜1/3 限定】</strong><span style="display:block">そば打ち体験 3,700円 → 3,500円</span><span style="display:block"><span style="display:inline-block">麺作り体験のお客様全員に</span><span style="display:inline-block">ジビエをサービス</span></span></span></p>
+      <p id="nye-note" style="display:block;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.6em 1.1em;background:#fef9f0;color:#2c1810;border-left:4px solid #c0392b;border-radius:4px;line-height:1.5;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.25);"><strong style="display:block;font-size:1rem;color:#c0392b;">年末年始も休まず営業します</strong><span style="font-size:.82rem;"><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">通常どおりご予約いただけます</span></span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：中身が変わったらこの文を差し替える。隠す時は display:block を display:none にする --><span id="nye-campaign" style="display:block;margin-top:.45em;padding-top:.45em;border-top:1px dashed #c0392b;font-size:.82rem;"><strong style="color:#c0392b;">【12/30〜1/3 限定】</strong><span style="display:block">そば打ち体験 3,700円 → 3,500円</span><span style="display:block"><span style="display:inline-block">麺作り体験のお客様全員に</span><span style="display:inline-block">ジビエをサービス</span></span></span><a href="#nye-news" style="pointer-events:auto;display:block;margin-top:.45em;font-size:.78rem;font-weight:700;color:#c0392b;text-decoration:underline;">くわしくはお知らせへ ↓</a></p>
       <script>if (Date.now() >= Date.UTC(2027, 0, 3, 15, 0, 0)) document.getElementById('nye-note').remove(); else if (location.search.indexOf('nye-preview') > -1) document.getElementById('nye-campaign').style.display = 'block';</script>
       <div class="soba-hero-eyebrow">忍野八海 そば打ち体験教室</div>
       <h1 class="soba-hero-title">手打ちの<br>一碗に<br>宿る魂</h1>
@@ -332,6 +332,15 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <section class="news-section">
 <h2 class="news-title">News</h2>
 <div class="news-blocks">
+<div class="news-block" id="nye-news" style="scroll-margin-top:96px;">
+<p><img decoding="async" class="news-image" src="assets/nye2026_20261220.webp" width="720" height="902" alt="高菜先生グループは年末年始も休まず営業します" style="width:100%;max-width:300px;height:auto;object-fit:contain;"></p>
+<div class="news-content">
+<h3><span style="display:inline-block">年末年始も</span><span style="display:inline-block">休まず営業します</span><span style="display:inline-block">（12/29〜1/3）</span></h3>
+<p><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">休まず営業します。</span><br><strong style="color:#c0392b;">12/30〜1/3 は年末年始キャンペーン</strong><br>・<span style="display:inline-block">そば打ち体験 1名 3,700円 → 3,500円</span><br>　<span style="display:inline-block">（セットで忍野八海そばを選んだ方も</span><span style="display:inline-block">1名 200円引き）</span><br>・<span style="display:inline-block">店内でお召し上がりの</span><span style="display:inline-block">麺作り体験のお客様に、</span><span style="display:inline-block">ジビエをサービス</span><br><span style="display:inline-block">前日までのご予約は</span><span style="display:inline-block">24時間受付の予約フォームから。</span><span style="display:inline-block">当日のご予約はお電話で。</span></p>
+<p style="margin-top:.8rem;"><a href="contact/" class="tsb-btn">予約フォームへ</a></p>
+</div>
+</div>
+<script>(function(){if(Date.now()>=Date.UTC(2027,0,3,15,0,0)){var n=document.getElementById('nye-news');if(n){ n.parentNode.removeChild(n);}}})();</script>
 <div class="news-block">
 <p><img decoding="async" class="news-image" src="assets/389342.jpg" alt="藍染体験"></p>
 <div class="news-content">
@@ -562,7 +571,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <div class="tsb-feature-img"><img loading="lazy" decoding="async" src="assets/soba_cutting_noodles.jpg" alt="そば打ち体験 麺切りの様子"></div>
 <div class="tsb-feature-body">
 <div class="tsb-feature-name">忍野八海 そば打ち体験</div>
-<div class="tsb-feature-price">¥3,700<small>（税込）/ 1名</small></div><!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><div class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></div>
+<div class="tsb-feature-price">¥3,700<small>（税込）/ 1名</small></div><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：中身が変わったらこの文を差し替える。隠す時は display:block を display:none にする --><div class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></div>
 <p class="tsb-feature-desc">富士山の湧き水で打つ手打ちそば。粉から、こねる・のばす・切るまでご自身の手で仕上げます。打ちたてのそばは、冷たいそば＋温かいつけ汁でお召し上がりいただけます。</p>
 <a href="contact/" class="tsb-btn">体験を予約する</a>
 </div>
@@ -741,7 +750,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <td style="text-align: right; width: 18.6164%;"><strong>￥3,500</strong></td>
 </tr>
 <tr>
-<th style="background-color: #f5f5f5; font-size: 12px; width: 81.2579%;">忍野八海そば作り<!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><span class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></span></th>
+<th style="background-color: #f5f5f5; font-size: 12px; width: 81.2579%;">忍野八海そば作り<!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：中身が変わったらこの文を差し替える。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></span></th>
 <td style="text-align: right; width: 18.6164%;"><strong>￥3,700</strong></td>
 </tr>
 <tr>

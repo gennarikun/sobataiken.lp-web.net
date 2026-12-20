@@ -249,7 +249,7 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 <div class="sbm-feature-img"><img src="../assets/soba_cutting_noodles.jpg" alt="そば打ち体験 麺切りの様子"></div>
 <div class="sbm-feature-body">
 <div class="sbm-feature-name">忍野八海 そば打ち体験</div>
-<div class="sbm-feature-price">¥3,700<small>（税込）/ 1名</small></div><!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><div class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></div>
+<div class="sbm-feature-price">¥3,700<small>（税込）/ 1名</small></div><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：中身が変わったらこの文を差し替える。隠す時は display:block を display:none にする --><div class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></div>
 <p class="sbm-feature-desc">富士山の湧き水で打つ手打ちそば。粉から、こねる・のばす・切るまでご自身の手で仕上げます。打ちたてのそばは、冷たいそば＋温かいつけ汁でお召し上がりいただけます。</p>
 <a href="../contact/" class="sbm-btn">体験を予約する</a>
 </div>
@@ -326,7 +326,7 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 <div class="sbm-rows">
 <div class="sbm-row" style="background:rgba(181,134,42,.12);"><span class="sbm-row-name" style="font-weight:700;">受け入れ 1〜20名様</span></div>
 <div class="sbm-row">
-<span class="sbm-row-name">忍野八海 そば打ち体験<span class="sbm-row-note">富士山の湧き水で打つ手打ちそば。冷たいそば＋温かいつけ汁</span><!-- 年末年始キャンペーン（仮の文）：公開する時は display:none を display:block にする --><span class="nye-camp" style="display:none;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></span></span>
+<span class="sbm-row-name">忍野八海 そば打ち体験<span class="sbm-row-note">富士山の湧き水で打つ手打ちそば。冷たいそば＋温かいつけ汁</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：中身が変わったらこの文を差し替える。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は</span><span style="display:inline-block"> ¥3,500</span></span></span>
 <span class="sbm-row-price">¥3,700</span>
 </div>
 <div class="sbm-row">
