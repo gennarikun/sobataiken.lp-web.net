@@ -373,11 +373,11 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 <span class="sbm-row-price"><span class="sbm-price-old">¥7,000</span>¥6,800</span>
 </div>
 <div class="sbm-row">
-<span class="sbm-row-name">七味作り体験セット<span class="sbm-row-note">麺作り体験 + 天然素材のオリジナル七味作り体験。専用瓶プレゼント</span></span>
+<span class="sbm-row-name">七味作り体験セット<span class="sbm-row-note">麺作り体験 + 天然素材のオリジナル七味作り体験。専用瓶プレゼント</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price"><span class="sbm-price-old">¥5,500</span>¥5,300</span>
 </div>
 <div class="sbm-row">
-<span class="sbm-row-name">山梨土産作り体験セット（すりだね）<span class="sbm-row-note">麺作り体験 + すりだねオリジナルブレンド体験</span></span>
+<span class="sbm-row-name">山梨土産作り体験セット（すりだね）<span class="sbm-row-note">麺作り体験 + すりだねオリジナルブレンド体験</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price"><span class="sbm-price-old">¥5,500</span>¥5,300</span>
 </div>
 <div class="sbm-row">

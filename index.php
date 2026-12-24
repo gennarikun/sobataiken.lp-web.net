@@ -687,7 +687,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 </tr>
 <tr style="height: 36px;">
 <th style="background-color: #f5f5f5; font-size: 12px; height: 36px;"><strong>麺作り体験 + 七味作り体験セット</strong><br>
-<span style="font-size: 10px;">お好きな麺打ち体験と、天然素材を合わせて作るオリジナル七味作り体験のセットです。七味唐辛子は日本の伝統的な薬膳唐辛子ですが、当店ではお客様の好みに合わせてミックス唐辛子を作る体験を行っております。専用の瓶もプレゼントしております。</span></th>
+<span style="font-size: 10px;">お好きな麺打ち体験と、天然素材を合わせて作るオリジナル七味作り体験のセットです。七味唐辛子は日本の伝統的な薬膳唐辛子ですが、当店ではお客様の好みに合わせてミックス唐辛子を作る体験を行っております。専用の瓶もプレゼントしております。</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; height: 36px;"><strong><del datetime="2021-08-05T02:32:09+00:00">￥5,500</del> →<span style="color: #ff0000;">￥5,300<br>
 </span></strong></td>
 </tr>
@@ -696,7 +696,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 </tr>
 <tr style="height: 36px;">
 <th style="background-color: #f5f5f5; font-size: 12px; height: 36px;"><strong>麺作り体験 + すりだね作り体験セット</strong><br>
-<span style="font-size: 10px;">お好きな麺打ち体験と、富士五湖エリアの万能辛味調味料すりだねをオリジナルブレンドで作る体験のセットです。すりだねは富士吉田の名物唐辛子です。ゴマやゴマ油をミックスさせたレシピが基本ですが、お客様の好みに合わせてオリジナルすりだねを作っていただけます。</span></th>
+<span style="font-size: 10px;">お好きな麺打ち体験と、富士五湖エリアの万能辛味調味料すりだねをオリジナルブレンドで作る体験のセットです。すりだねは富士吉田の名物唐辛子です。ゴマやゴマ油をミックスさせたレシピが基本ですが、お客様の好みに合わせてオリジナルすりだねを作っていただけます。</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; height: 36px;"><strong><del datetime="2021-08-05T02:32:09+00:00">￥5,500</del> →<span style="color: #ff0000;">￥5,300<br>
 </span></strong></td>
 </tr>
