@@ -77,18 +77,18 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺作り体験<br>
-<span style="font-size: 10px;">麺2人前</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選ぶと1名 200円引き</span></span></th>
+<span style="font-size: 10px;">麺2人前</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong>￥2,500</strong></td>
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺＋すりだね作り体験セット<br>
-<span style="font-size: 10px;">麺2人前 + すりだね作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選ぶと1名 200円引き</span></span></th>
+<span style="font-size: 10px;">麺2人前 + すりだね作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong><s>￥4,500</s></strong><br>
 <strong><span style="color: #ff0000;"><span style="color: #000000;">→</span>￥4,200</span></strong></td>
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺＋七味作り体験セット<br>
-<span style="font-size: 10px;">麺2人前 + お土産七味作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選ぶと1名 200円引き</span></span></th>
+<span style="font-size: 10px;">麺2人前 + お土産七味作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong><s>￥4,500</s></strong><br>
 <strong><span style="color: #ff0000;"><span style="color: #000000;">→</span>￥4,200</span></strong></td>
 </tr>
@@ -308,5 +308,7 @@ const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(
 </script>
 <script type="text/javascript" src="../js/lib.min.js"></script>
 <script type="text/javascript" src="../js/script.js?v=202611130146"></script>
+<!-- 年末年始キャンペーンの注記（.nye-camp）を 2027-01-04 0:00 日本時間に消す（ほかのページと同じ1行・2026-12-24） -->
+<script>(function(){var c=document.querySelectorAll('.nye-camp'),i;if(Date.now()>=Date.UTC(2027,0,3,15,0,0)){for(i=c.length-1;i>=0;i--)c[i].parentNode.removeChild(c[i]);}})();</script>
 </body>
 </html>

@@ -381,7 +381,7 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 <span class="sbm-row-price"><span class="sbm-price-old">¥5,500</span>¥5,300</span>
 </div>
 <div class="sbm-row">
-<span class="sbm-row-name">黒蜜きな粉作り体験セット<span class="sbm-row-note">麺作り体験 + デザート（黒蜜きな粉餅）</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺に忍野八海そばを選ぶと1名 200円引き</span></span></span>
+<span class="sbm-row-name">黒蜜きな粉作り体験セット<span class="sbm-row-note">麺作り体験 + デザート（黒蜜きな粉餅）</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price">¥4,200</span>
 </div>
 </div>
@@ -397,15 +397,15 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 <div class="sbm-body">
 <div class="sbm-rows">
 <div class="sbm-row">
-<span class="sbm-row-name">お土産麺作り体験<span class="sbm-row-note">手打ち麺2人前（持ち帰り）。食事なし・60分以内。ご自宅でご家族・友人と一緒にお楽しみください</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></span>
+<span class="sbm-row-name">お土産麺作り体験<span class="sbm-row-note">手打ち麺2人前（持ち帰り）。食事なし・60分以内。ご自宅でご家族・友人と一緒にお楽しみください</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price">¥2,500</span>
 </div>
 <div class="sbm-row">
-<span class="sbm-row-name">お土産麺＋すりだね作り体験セット<span class="sbm-row-note">麺2人前（お持ち帰り）＋ すりだね作り体験</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></span>
+<span class="sbm-row-name">お土産麺＋すりだね作り体験セット<span class="sbm-row-note">麺2人前（お持ち帰り）＋ すりだね作り体験</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price"><span class="sbm-price-old">¥4,500</span>¥4,200</span>
 </div>
 <div class="sbm-row">
-<span class="sbm-row-name">お土産麺＋七味作り体験セット<span class="sbm-row-note">麺2人前（お持ち帰り）＋ 七味作り体験</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></span>
+<span class="sbm-row-name">お土産麺＋七味作り体験セット<span class="sbm-row-note">麺2人前（お持ち帰り）＋ 七味作り体験</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price"><span class="sbm-price-old">¥4,500</span>¥4,200</span>
 </div>
 <div class="sbm-row">
@@ -463,7 +463,7 @@ body.custom-background { background-image: url("../assets/1111-1.jpg"); backgrou
 </div>
 <div class="sbm-rows" style="margin-top:1.2rem;">
 <div class="sbm-row">
-<span class="sbm-row-name">麺作り＋染め物体験セット<span class="sbm-row-note">お食事付き麺作り体験 ＋ 染め物体験。素材代別途</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺に忍野八海そばを選ぶと1名 200円引き</span></span></span>
+<span class="sbm-row-name">麺作り＋染め物体験セット<span class="sbm-row-note">お食事付き麺作り体験 ＋ 染め物体験。素材代別途</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></span>
 <span class="sbm-row-price"><span class="sbm-price-old">¥7,000</span>¥6,800</span>
 </div>
 <div class="sbm-row">
