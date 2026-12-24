@@ -336,7 +336,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 <p><img decoding="async" class="news-image" src="assets/nye2026_20261220.webp" width="720" height="902" alt="高菜先生グループは年末年始も休まず営業します" style="width:100%;max-width:300px;height:auto;object-fit:contain;"></p>
 <div class="news-content">
 <h3><span style="display:inline-block">年末年始も</span><span style="display:inline-block">休まず営業します</span><span style="display:inline-block">（12/29〜1/3）</span></h3>
-<p><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">休まず営業します。</span><br><strong style="color:#c0392b;">12/30〜1/3 は年末年始キャンペーン</strong><br>・<span style="display:inline-block">そば打ち体験 1名 3,700円 → 3,500円</span><br>　<span style="display:inline-block">（セットで忍野八海そばを選んだ方も</span><span style="display:inline-block">1名 200円引き）</span><br>・<span style="display:inline-block">店内でお召し上がりの</span><span style="display:inline-block">麺作り体験のお客様に、</span><span style="display:inline-block">ジビエをサービス</span><br><span style="display:inline-block">前日までのご予約は</span><span style="display:inline-block">24時間受付の予約フォームから。</span><span style="display:inline-block">当日のご予約はお電話で。</span></p>
+<p><span style="display:inline-block">12月29日（火）〜1月3日（日）も</span><span style="display:inline-block">休まず営業します。</span><br><strong style="color:#c0392b;">12/30〜1/3 は年末年始キャンペーン</strong><br>・<span style="display:inline-block">そば打ち体験 1名 3,700円 → 3,500円</span><br>　<span style="display:inline-block">（セットで忍野八海そばを選んだ方、</span><span style="display:inline-block">お土産麺（持ち帰り）でそばを選んだ方も</span><span style="display:inline-block">1名 200円引き）</span><br>・<span style="display:inline-block">店内でお召し上がりの</span><span style="display:inline-block">麺作り体験のお客様に、</span><span style="display:inline-block">ジビエをサービス</span><br><span style="display:inline-block">前日までのご予約は</span><span style="display:inline-block">24時間受付の予約フォームから。</span><span style="display:inline-block">当日のご予約はお電話で。</span></p>
 <p style="margin-top:.8rem;"><a href="contact/" class="tsb-btn">予約フォームへ</a></p>
 </div>
 </div>
@@ -705,7 +705,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 </tr>
 <tr style="height: 25px;">
 <th style="background-color: #f5f5f5; font-size: 12px; height: 25px;"><strong>麺作り体験 + 黒蜜きな粉餅体験</strong><br>
-<span style="font-size: 10px;">お好きな麺打ち体験と人気のお菓子作り体験がセットになりました。</span></th>
+<span style="font-size: 10px;">お好きな麺打ち体験と人気のお菓子作り体験がセットになりました。</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">麺に忍野八海そばを選ぶと1名 200円引き</span></span></th>
 <td style="text-align: right; height: 25px;"><strong><span style="color: #ff0000;">￥4,200</span></strong></td>
 </tr>
 <tr style="height: 21px;">
@@ -794,18 +794,18 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺作り体験<br>
-<span style="font-size: 10px;">麺2人前</span></th>
+<span style="font-size: 10px;">麺2人前</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong>￥2,500</strong></td>
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺＋すりだね作り体験セット<br>
-<span style="font-size: 10px;">麺2人前 + すりだね作り体験セット</span></th>
+<span style="font-size: 10px;">麺2人前 + すりだね作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong><s>￥4,500</s></strong><br>
 <strong><span style="color: #ff0000;"><span style="color: #000000;">→</span>￥4,200</span></strong></td>
 </tr>
 <tr>
 <th style="background-color: #f5f5f5; font-size: 12px; width: 69.5775%;">お土産麺＋七味作り体験セット<br>
-<span style="font-size: 10px;">麺2人前 + お土産七味作り体験セット</span></th>
+<span style="font-size: 10px;">麺2人前 + お土産七味作り体験セット</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：お土産麺も麺にそばを選ぶと200円引き（2026-12-24 オーナー）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block">12/30〜1/3 のご来店は、</span><span style="display:inline-block">麺にそばを選ぶと1名 200円引き</span></span></th>
 <td style="text-align: right; width: 30.2817%;"><strong><s>￥4,500</s></strong><br>
 <strong><span style="color: #ff0000;"><span style="color: #000000;">→</span>￥4,200</span></strong></td>
 </tr>
