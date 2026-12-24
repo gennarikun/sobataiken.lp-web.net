@@ -678,7 +678,7 @@ body.custom-background { background-image: url("assets/1111-1.jpg"); background-
 </tr>
 <tr style="height: 36px;">
 <th style="background-color: #f5f5f5; font-size: 12px; height: 36px;"><strong>麺作り体験 + 藍染体験セット</strong><br>
-<span style="font-size: 10px;">お好きな麺打ち体験と、大人気藍染体験のセットです。手作業による一人ひとりの感覚、キレイに染めようという想いによって、オリジナルの染め物が生まれていきます。素材の値段が別途500円～発生いたします。</span></th>
+<span style="font-size: 10px;">お好きな麺打ち体験と、大人気藍染体験のセットです。手作業による一人ひとりの感覚、キレイに染めようという想いによって、オリジナルの染め物が生まれていきます。素材の値段が別途500円～発生いたします。</span><!-- 年末年始キャンペーン（12/30〜1/3・設計書_年末年始キャンペーン_12-19.md）：セットも麺に忍野八海そばを選ぶと200円引き（2026-12-24）。隠す時は display:block を display:none にする --><span class="nye-camp" style="display:block;color:#c0392b;font-size:.8rem;font-weight:700;line-height:1.5;margin-top:.3em;"><span style="display:inline-block;color:inherit;font-size:inherit">12/30〜1/3 のご来店は、</span><span style="display:inline-block;color:inherit;font-size:inherit">忍野八海そばを選んだ方だけ1名 200円引き</span><span style="display:inline-block;color:inherit;font-size:inherit">（ほかの麺は通常料金）</span></span></th>
 <td style="text-align: right; height: 36px;"><strong><del datetime="2021-08-05T02:32:09+00:00">￥7,000</del> →<span style="color: #ff0000;">￥6,800<br>
 </span></strong></td>
 </tr>
