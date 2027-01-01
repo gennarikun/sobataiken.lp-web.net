@@ -6,3 +6,12 @@ AddHandler x-httpd-php8.1 .html
 AddHandler x-httpd-php8.0 .html
 AddHandler x-httpd-php7.4 .html
 AddHandler application/x-httpd-php .html
+
+# 安全のヘッダー（2027-01-01 追加・出どころ OWASP HTTP Headers Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html）
+# HSTS＝httpsだけで開かせる／nosniff＝種類の偽装を止める／X-Frame-Options＝他のサイトの枠に入れさせない（なりすまし押させ対策）／Referrer＝行き先に送る元URLを絞る
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
